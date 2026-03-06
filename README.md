@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**UdiBoh/UdiBoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+I am Udi, a PhD researcher working in an interdisciplinary field of microbiology, immunology and computational biology. 
+My research focuses on innate immune exhaustion through the integration single-cell RNA sequencing and spatial transcriptomics. 
+I also work on understanding neutrophil biology and host pathogen interactions in mycobacteria. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+I enjoy employing computational appraoches to uncover cellular heterogeneity and spatial immune organization. 
+
+
+Education:
+- Ph.D in Genetics, Bioinformatics and Computational Biology (GBCB) (2021-present)
+- B.Sc in biologywith a minor in mathematics, Hollins University (2021)
+  
